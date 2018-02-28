@@ -6,8 +6,6 @@ https://stackoverflow.com/questions/6394599/android-turn-on-off-wifi-hotspot-pro
 
 https://stackoverflow.com/questions/17152847/create-wifi-hotspot-configuration-in-android
 
-https://github.com/sadhurahul/MultipleRuntimePermissions
-
 https://androidexample.com/Create_A_Simple_Listview_-_Android_Example/index.php?view=article_discription&aid=65
 
 http://android-er.blogspot.sk/2015/12/retrieve-ip-and-mac-addresses-from.html
@@ -15,3 +13,5 @@ http://android-er.blogspot.sk/2015/12/retrieve-ip-and-mac-addresses-from.html
 https://androidexample.com/Create_A_Simple_Listview_-_Android_Example/index.php?view=article_discription&aid=65
 
 http://omtlab.com/android-enable-disable-hotspot-programmatically/
+
+https://androidjson.com/android-request-multiple-runtime-permissions/
