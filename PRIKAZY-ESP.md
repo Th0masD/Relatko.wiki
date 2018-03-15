@@ -38,3 +38,8 @@ AT+RST#013#010
 
 AT+SYSGPIODIR=5,1#013#010
 AT+SYSGPIOWRITE=5,0#013#010
+
+
+https://alselectro.wordpress.com/2015/05/13/wifi-module-esp8266-2-tcp-client-server-mode/
+
+
