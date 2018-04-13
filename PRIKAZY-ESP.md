@@ -1,23 +1,12 @@
-AT+CIFSR#013#010
-AT+CWLAP#013#010
-AT+CWJAP="UM1","meranieUM07"#013#010
+/////Nastavenie Rychlosti
+AT+UART=19200,8,1,0,1<CR><LF>
 
 
-
-Postup:
-AT+CWMODE=1#013#010
-AT+CWJAP="UM1","meranieUM07"#013#010
-AT+CIPMUX=1#013#010
-AT+CIPSERVER=1,80#013#010
-
-
-
-/////////////////////////////////////////////////////////////////
-Poslanie dát do prehliadača (pre Putty treba zvoliť Telnet po príkaze AT+CIPCLOSE=0 sa okno putty zatvori)
-AT+CWMODE=1#013#010
-AT+CWJAP="UM1","meranieUM07"#013#010
-AT+CIPMUX=1#013#010
-AT+CIPSERVER=1,80#013#010
+////Pripojenie na AP
+AT+CWMODE=1
+AT+CWJAP="RELE",""
+AT+CIPMUX=1
+AT+CIPSERVER=1,80
 
 //otvoriť komunikáciu z prehliadača na IP adresu
 AT+CIPSEND=0,12#013#010
