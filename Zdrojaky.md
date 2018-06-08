@@ -15,3 +15,6 @@ https://androidexample.com/Create_A_Simple_Listview_-_Android_Example/index.php?
 http://omtlab.com/android-enable-disable-hotspot-programmatically/
 
 https://androidjson.com/android-request-multiple-runtime-permissions/
+
+SMS-ky
+http://www.javarticles.com/2015/04/android-receiving-sms-example.html
