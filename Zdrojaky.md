@@ -18,3 +18,5 @@ https://androidjson.com/android-request-multiple-runtime-permissions/
 
 SMS-ky
 http://www.javarticles.com/2015/04/android-receiving-sms-example.html
+
+https://javapapers.com/android/android-receive-sms-tutorial/
