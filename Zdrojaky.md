@@ -20,3 +20,5 @@ SMS-ky
 http://www.javarticles.com/2015/04/android-receiving-sms-example.html
 
 https://javapapers.com/android/android-receive-sms-tutorial/
+
+http://www.gadgetsaint.com/android/read-sms-messages-android/#.WzoTk7gyVhE
